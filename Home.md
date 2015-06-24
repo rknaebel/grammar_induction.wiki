@@ -1,6 +1,7 @@
 # Welcome to the grammar_induction wiki!
 
 ## How to use ConvertToLisp.java
+* You have to know where the alto.jar file is (for me it is in the same folder). 
 * **compile** (if needed): _javac -cp '.:./alto.jar'  ConvertToLisp.java_
 * **run**: _java -cp '.:./alto.jar'  ConvertToLisp **grammar** **corpus**_
 
